@@ -1,0 +1,110 @@
+2026-05-18 13:55:02 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-05-18 13:55:02 [main] INFO  c.e.e.EmployeeApiApplicationTests - Starting EmployeeApiApplicationTests using Java 21.0.8 with PID 9664 (started by Hp in C:\java dev\employee-api)
+2026-05-18 13:55:02 [main] DEBUG c.e.e.EmployeeApiApplicationTests - Running with Spring Boot v3.5.12, Spring v6.2.17
+2026-05-18 13:55:02 [main] INFO  c.e.e.EmployeeApiApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-05-18 13:55:05 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-18 13:55:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 420 ms. Found 1 JPA repository interface.
+2026-05-18 13:55:08 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-05-18 13:55:09 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@69e3caa1
+2026-05-18 13:55:09 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-05-18 13:55:09 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/employeedb (PostgreSQL 18.4)
+2026-05-18 13:55:09 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 18.4 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 17.
+2026-05-18 13:55:10 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.234s)
+2026-05-18 13:55:10 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 3
+2026-05-18 13:55:10 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2026-05-18 13:55:11 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-18 13:55:11 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.44.Final
+2026-05-18 13:55:11 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-05-18 13:55:13 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-18 13:55:14 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-18 13:55:14 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.4
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-18 13:55:18 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-18 13:55:18 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-18 13:55:19 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-18 13:55:21 [main] INFO  c.e.e.EmployeeApiApplicationTests - Started EmployeeApiApplicationTests in 21.052 seconds (process running for 28.075)
+2026-05-18 13:55:23 [main] INFO  c.e.e.service.EmployeeService - Updating employee with id: 99
+2026-05-18 13:55:23 [main] INFO  c.e.e.service.EmployeeService - Fetching employee with id: 99
+2026-05-18 13:55:23 [main] WARN  c.e.e.service.EmployeeService - Employee not found with id: 99
+2026-05-18 13:55:24 [main] INFO  c.e.e.service.EmployeeService - Fetching all employees
+2026-05-18 13:55:24 [main] DEBUG c.e.e.service.EmployeeService - Found 0 employees
+2026-05-18 13:55:24 [main] INFO  c.e.e.service.EmployeeService - Fetching all employees
+2026-05-18 13:55:24 [main] DEBUG c.e.e.service.EmployeeService - Found 1 employees
+2026-05-18 13:55:24 [main] INFO  c.e.e.service.EmployeeService - Fetching employee with id: 1
+2026-05-18 13:55:24 [main] INFO  c.e.e.service.EmployeeService - Creating new employee with email: jane@example.com
+2026-05-18 13:55:24 [main] INFO  c.e.e.service.EmployeeService - Successfully created employee with id: null
+2026-05-18 13:55:24 [main] INFO  c.e.e.service.EmployeeService - Deleting employee with id: 1
+2026-05-18 13:55:24 [main] INFO  c.e.e.service.EmployeeService - Successfully deleted employee with id: 1
+2026-05-18 13:55:24 [main] INFO  c.e.e.service.EmployeeService - Creating new employee with email: jane@example.com
+2026-05-18 13:55:24 [main] INFO  c.e.e.service.EmployeeService - Successfully created employee with id: 1
+2026-05-18 13:55:24 [main] INFO  c.e.e.service.EmployeeService - Updating employee with id: 1
+2026-05-18 13:55:24 [main] INFO  c.e.e.service.EmployeeService - Fetching employee with id: 1
+2026-05-18 13:55:24 [main] INFO  c.e.e.service.EmployeeService - Successfully updated employee with id: 1
+2026-05-18 13:55:24 [main] INFO  c.e.e.service.EmployeeService - Deleting employee with id: 99
+2026-05-18 13:55:24 [main] WARN  c.e.e.service.EmployeeService - Attempted to delete non-existent employee with id: 99
+2026-05-18 13:55:24 [main] INFO  c.e.e.service.EmployeeService - Fetching employee with id: 99
+2026-05-18 13:55:24 [main] WARN  c.e.e.service.EmployeeService - Employee not found with id: 99
+2026-05-18 13:55:24 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-18 13:55:24 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-05-18 13:55:25 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-05-18 13:56:13 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-05-18 13:56:13 [main] INFO  c.e.e.EmployeeApiApplicationTests - Starting EmployeeApiApplicationTests using Java 21.0.8 with PID 24448 (started by Hp in C:\java dev\employee-api)
+2026-05-18 13:56:13 [main] DEBUG c.e.e.EmployeeApiApplicationTests - Running with Spring Boot v3.5.12, Spring v6.2.17
+2026-05-18 13:56:13 [main] INFO  c.e.e.EmployeeApiApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-05-18 13:56:16 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-18 13:56:17 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 310 ms. Found 1 JPA repository interface.
+2026-05-18 13:56:20 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-05-18 13:56:21 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@37846cc2
+2026-05-18 13:56:21 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-05-18 13:56:21 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/employeedb (PostgreSQL 18.4)
+2026-05-18 13:56:22 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 18.4 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 17.
+2026-05-18 13:56:22 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.237s)
+2026-05-18 13:56:22 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 3
+2026-05-18 13:56:22 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2026-05-18 13:56:23 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-18 13:56:23 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.44.Final
+2026-05-18 13:56:23 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-05-18 13:56:25 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-18 13:56:25 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-18 13:56:25 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.4
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-18 13:56:29 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-18 13:56:29 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-18 13:56:30 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-18 13:56:32 [main] INFO  c.e.e.EmployeeApiApplicationTests - Started EmployeeApiApplicationTests in 21.384 seconds (process running for 28.488)
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Updating employee with id: 99
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Fetching employee with id: 99
+2026-05-18 13:56:35 [main] WARN  c.e.e.service.EmployeeService - Employee not found with id: 99
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Fetching all employees
+2026-05-18 13:56:35 [main] DEBUG c.e.e.service.EmployeeService - Found 0 employees
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Fetching all employees
+2026-05-18 13:56:35 [main] DEBUG c.e.e.service.EmployeeService - Found 1 employees
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Fetching employee with id: 1
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Creating new employee with email: jane@example.com
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Successfully created employee with id: null
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Deleting employee with id: 1
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Successfully deleted employee with id: 1
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Creating new employee with email: jane@example.com
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Successfully created employee with id: 1
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Updating employee with id: 1
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Fetching employee with id: 1
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Successfully updated employee with id: 1
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Deleting employee with id: 99
+2026-05-18 13:56:35 [main] WARN  c.e.e.service.EmployeeService - Attempted to delete non-existent employee with id: 99
+2026-05-18 13:56:35 [main] INFO  c.e.e.service.EmployeeService - Fetching employee with id: 99
+2026-05-18 13:56:35 [main] WARN  c.e.e.service.EmployeeService - Employee not found with id: 99
+2026-05-18 13:56:35 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-18 13:56:36 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-05-18 13:56:36 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
